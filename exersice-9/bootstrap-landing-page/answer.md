@@ -5,10 +5,10 @@ navbar which is to set up and navbar-brand is to styles your logo/title
 and fw-bold for make the title bold.
 
 ## 2. Which value on the navbar button points to the menu?
-The value id="lessonMenu" is points to the menu and the aira-controls="lessonMenu" is to point the menu.
+The "lessonMenu" is to target the "collapse navbar-collapse" id="lessonMenu"> so itb can call out the bar when it become to phone size.
 
 ## 3. Which grid classes changed the layout of the hero section?
-<section class="pattern-intro py-5"> is change the layout of hero section.
+The grid classes are container,row and col-lg-6
 
 ## 4. Which card classes did you use?
 The card i use is card on each <article class="card h-100 topic-card"> and <div class="card border-0 shadow-sm">
