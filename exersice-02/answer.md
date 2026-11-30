@@ -7,10 +7,10 @@
 The `body` is the selector
 
 ## 3. In that same rule, what is the property and what is the value?
-The property is for the background_color and the value is the colour code.
+The property is background-color, and for example #ffffff is white colour.
 
 ## 4. Why does `.resource-card` start with a dot in CSS?
-It is because resource-card has a dot.
+To make a card.
 
 ## 5. What is the difference between padding and margin in the resource card?
 The padding is the spacing inside the border, margin is the spcing outside the border.
