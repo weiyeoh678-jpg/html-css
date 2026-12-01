@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-row">
+      <a href="#about" class="brand">Yeoh Seng Wei</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About Me </a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#work">Travel</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="band">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="tag">My Portfolio</p>
+          <h1>Yeoh Seng Wei</h1>
+          <p class="lead">
+            Hi I'm from a small town call Teluk Intan and currently stay in penang to study software at Forward College and 
+            here is the things that i learn in here and click skills to read.
+          </p>
+          <div class="actions">
+            <a href="#work" class="btn btn-primary">what I'm Interest</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/seng wei photo.jpeg" alt="Seng wei photo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="band band-tint">
+      <div class="container">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p>Practical in HTML,CSS and Responsive Check</p>
+        </div>
+        <div class="grid-3">
+          <article class="panel">
+            <h3>HTML</h3>
+            <p>Uses clear landmarks, logical headings, descriptive alt text, and explicit form labels.</p>
+          </article>
+          <article class="panel">
+            <h3>Flexbox & Grid</h3>
+            <p>Arranges headers, cards, and multi-column sections cleanly without unwanted horizontal scroll.</p>
+          </article>
+          <article class="panel">
+            <h3>Responsive Checks</h3>
+            <p>Tests readability, image scaling, and spacing across mobile, tablet, and desktop viewports.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Place I visit</h2>
+          <p>I love to visit other place insteade of my own place .</p>
+        </div>
+        <div class="grid-3">
+          <article class="panel card-item">
+            <img src="images/Kl.jpg" alt="City street scene with local shopfronts and trees" />
+            <div class="panel-body">
+              <h3>Kl</h3>
+              <p>The most tourist come to visit when they landing Malaysia.</p>
+            </div>
+          </article>
+          <article class="panel card-item">
+            <img src="images/guangzhou.jpg" alt="Pour-over coffee server and ceramic cup on a table" />
+            <div class="panel-body">
+              <h3>guangzhou</h3>
+              <p>event i just visit small part of it but the wheater and also food is suitable for us not too 
+                spicy or salty.
+              </p>
+            </div>
+          </article>
+          <article class="panel card-item">
+            <img src="images/melaka.jpg" alt="Code editor and browser preview side by side on a screen" />
+            <div class="panel-body">
+              <h3>melaka</h3>
+              <p>one of the historical place and the chicken rice is nice.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="band band-tint">
+      <div class="container">
+        <div class="section-head">
+          <h2>Journey</h2>
+          <p>What i learn with step by step to accive my goal.</p>
+        </div>
+        <ol class="step-list">
+          <li class="panel">
+            <strong>Web develop </strong>
+            <span>Basicaly use html and css to develop a webside.</span>
+          </li>
+          <li class="panel">
+            <strong>Mobile develop</strong>
+            <span>Teach us how to develope a mobile app .</span>
+          </li>
+          <li class="panel">
+            <strong>Database</strong>
+            <span>Basicaly is a way to store data like your contact what your late online time.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Leave your name, email, and note below.</p>
+        </div>
+        <form class="form-box" action="#" method="post">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field">
+            <label for="note">Message</label>
+            <textarea id="note" name="note" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Note</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footbar">
+    <div class="container footbar-row">
+      <p>Seng Wei ~~~ Portfolio</p>
+      <a href="#about">Home</a>
+    </div>
+  </footer>
+</body>
+</html>
