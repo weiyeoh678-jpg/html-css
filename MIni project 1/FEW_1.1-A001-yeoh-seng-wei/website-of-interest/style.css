@@ -1,0 +1,110 @@
+/* Theme Colors */
+:root {
+  --coffee-dark: #3e2723;
+  --coffee-main: #6f4e37;
+  --coffee-hover: #563b28;
+  --coffee-cream: #f8f5f2;
+  --coffee-light: #efe6dd;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c2c2c;
+}
+
+/* Custom Coffee Utility Classes */
+.text-coffee {
+  color: var(--coffee-main) !important;
+}
+
+.bg-coffee-light {
+  background-color: var(--coffee-light);
+}
+
+.bg-light-cream {
+  background-color: var(--coffee-cream);
+}
+
+.btn-coffee {
+  background-color: var(--coffee-main);
+  border-color: var(--coffee-main);
+  color: #ffffff;
+}
+
+.btn-coffee:hover {
+  background-color: var(--coffee-hover);
+  border-color: var(--coffee-hover);
+  color: #ffffff;
+}
+
+.btn-outline-coffee {
+  color: var(--coffee-main);
+  border-color: var(--coffee-main);
+}
+
+.btn-outline-coffee:hover {
+  background-color: var(--coffee-main);
+  color: #ffffff;
+}
+
+/* Navbar Alignment & Active State */
+.navbar .container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  color: #444;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--coffee-main) !important;
+  font-weight: 700;
+}
+
+/* Hero Section with Background Photo & Dark Overlay */
+.hero-section {
+  background: linear-gradient(rgba(35, 22, 16, 0.72), rgba(35, 22, 16, 0.72)),
+              url('images/dreap-coffee.png') center/cover no-repeat;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+}
+
+/* Flavor Cards */
+.coffee-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.coffee-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-banner {
+  min-height: 110px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.banner-fruity {
+  background: linear-gradient(135deg, #f3d5d5, #e6b8b8);
+}
+
+.banner-nutty {
+  background: linear-gradient(135deg, #e6ccb2, #d4a373);
+}
+
+.banner-choco {
+  background: linear-gradient(135deg, #5c3d2e, #3e2723);
+}

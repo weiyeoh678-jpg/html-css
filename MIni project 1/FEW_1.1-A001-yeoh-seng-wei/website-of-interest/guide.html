@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Simple tips for buying fresh coffee beans and getting personalized recommendations.">
+    <title>Guide | Choose Your Own Coffee</title>
+    <link rel="stylesheet" href="vendor/bootstrap-5.3.9/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="page-top">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-coffee" href="index.html">Choose Your Own Coffee</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+          Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav text-uppercase ms-auto">
+            <li class="nav-item px-lg-2"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="varieties.html">Varieties</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="origins.html">Origins</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="flavors.html">Flavors</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="brands.html">Brands</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link active" href="guide.html">Guide</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="py-5 bg-coffee-light border-bottom">
+      <div class="container py-2">
+        <p class="text-uppercase fw-bold text-coffee small mb-1">Buying &amp; Brewing</p>
+        <h1 class="display-5 fw-bold mb-2">Beginner's Buying Guide</h1>
+        <p class="lead text-muted mb-0">Three simple checks to help you pick the freshest bag of coffee beans every time.</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-5 bg-light-cream">
+      <div class="container">
+        
+        <!-- 3 Simple Buying Tip Cards -->
+        <div class="row g-4">
+          <!-- Tip 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden coffee-card">
+              <div class="card-banner banner-fruity p-4">
+                <h4 class="fw-bold mb-0 text-dark">1. Check the Roast Date</h4>
+              </div>
+              <div class="card-body p-4">
+                <span class="badge bg-coffee-light text-coffee mb-3">Freshness First</span>
+                <p class="mb-2">Look for a <strong>"Roasted On"</strong> date instead of just a best-before date.</p>
+                <p class="text-muted small mb-0">Coffee beans taste brightest and most aromatic within <strong>1 to 4 weeks</strong> after roasting.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tip 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden coffee-card">
+              <div class="card-banner banner-nutty p-4">
+                <h4 class="fw-bold mb-0 text-dark">2. Match Your Brewer</h4>
+              </div>
+              <div class="card-body p-4">
+                <span class="badge bg-coffee-light text-coffee mb-3">Brew Method</span>
+                <p class="mb-2">Choose <strong>Light or Medium</strong> roasts for pour-over and drip coffee makers.</p>
+                <p class="text-muted small mb-0">Choose <strong>Medium or Dark</strong> roasts if you enjoy espresso or coffee with milk.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tip 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden coffee-card">
+              <div class="card-banner banner-choco p-4">
+                <h4 class="fw-bold mb-0 text-white">3. Whole Bean vs. Ground</h4>
+              </div>
+              <div class="card-body p-4">
+                <span class="badge bg-coffee-light text-coffee mb-3">Storage &amp; Grind</span>
+                <p class="mb-2">Buy <strong>whole beans</strong> if you own a grinder to keep flavors locked in longer.</p>
+                <p class="text-muted small mb-0">Store beans in an airtight container away from direct sunlight and heat.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simple Recommendation Form -->
+        <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm mt-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <p class="text-uppercase fw-bold text-coffee small mb-1">Need Help Choosing?</p>
+              <h3 class="fw-bold mb-2">Ask for a Bean Recommendation</h3>
+              <p class="text-muted mb-0">
+                Tell us your favorite flavor style and how you brew at home, and we will suggest a great starting bean for you.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="userName" class="form-label small fw-semibold">Your Name</label>
+                    <input type="text" class="form-control" id="userName" placeholder="Enter your name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="userEmail" class="form-label small fw-semibold">Email Address</label>
+                    <input type="email" class="form-control" id="userEmail" placeholder="name@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="flavorSelect" class="form-label small fw-semibold">Preferred Flavor</label>
+                    <select class="form-select" id="flavorSelect">
+                      <option value="fruity">Floral &amp; Fruity (Light)</option>
+                      <option value="nutty" selected>Nutty &amp; Caramel (Medium)</option>
+                      <option value="chocolatey">Rich &amp; Chocolatey (Dark)</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="brewSelect" class="form-label small fw-semibold">How Do You Drink It?</label>
+                    <select class="form-select" id="brewSelect">
+                      <option value="black">Black / Pour-Over</option>
+                      <option value="milk">With Milk / Latte</option>
+                      <option value="iced">Iced Coffee</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-coffee px-4">Get My Recommendation</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container text-center">
+        <ul class="list-inline mb-2">
+          <li class="list-inline-item mx-2"><a href="index.html" class="text-light text-decoration-none small">Home</a></li>
+          <li class="list-inline-item mx-2"><a href="varieties.html" class="text-light text-decoration-none small">Varieties</a></li>
+          <li class="list-inline-item mx-2"><a href="origins.html" class="text-light text-decoration-none small">Origins</a></li>
+          <li class="list-inline-item mx-2"><a href="flavors.html" class="text-light text-decoration-none small">Flavors</a></li>
+          <li class="list-inline-item mx-2"><a href="brands.html" class="text-light text-decoration-none small">Brands</a></li>
+          <li class="list-inline-item mx-2"><a href="guide.html" class="text-light text-decoration-none small">Guide</a></li>
+        </ul>
+        <p class="text-secondary small mb-0">&copy; 2026 Choose Your Own Coffee. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="vendor/bootstrap-5.3.9/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

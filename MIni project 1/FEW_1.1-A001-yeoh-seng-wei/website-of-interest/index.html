@@ -1,31 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Choose a coffee </title>
-  <link rel="stylesheet" href="vendor/bootstrap-5.3.9/css/bootstrap.min.css">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="vendor/bootstrap-5.3.9/js/bootstrap.bundle.min.js"></script>
-</head>
-<body>
-  <header id="home" class="site-header sticky-top">
-    <nav class="navbar navbar-expand-lg py-3" aria-label="Main navigation">
-    <div class ="container">
-      <a class="navbar-brand brand-link d-flex align-items-center gap-2" href="#home">
-        <img class="brand-link" src="images/Dreap coffee.jpg" alt="Drip coffee logo">
-        <span>Choose your own coffee</span>
-      </a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore coffee bean varieties, origins, flavors, and brands.">
+    <title>Choose Your Own Coffee</title>
+    <link rel="stylesheet" href="vendor/bootstrap-5.3.9/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="page-top">
 
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#siteMenu"
-        aria-controls="siteMenu"
-        aria-expanded="false"
-        aria-label="navbar-toggler-icon"
-      >
-       <span class="navbar-toggler-icon"></span>
-      </button>
-      
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-coffee" href="index.html">Choose Your Own Coffee</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+          Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav text-uppercase ms-auto">
+            <li class="nav-item px-lg-2"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="varieties.html">Varieties</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="origins.html">Origins</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="flavors.html">Flavors</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="brands.html">Brands</a></li>
+            <li class="nav-item px-lg-2"><a class="nav-link" href="guide.html">Guide</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section (Background Image + Intro + Highlight Box) -->
+    <header class="hero-section py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span class="badge bg-coffee-light text-coffee text-uppercase mb-2 px-3 py-2">Coffee Bean Guide</span>
+            <h1 class="display-4 fw-bold text-white mb-3">Discover the Unique Flavor of Every Coffee Bean</h1>
+            <p class="lead text-light mb-4">
+              From regional terroir and bean species to roasting brands, easily understand the coffee in your cup.
+            </p>
+            <a href="flavors.html" class="btn btn-coffee btn-lg px-4">Start Exploring</a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-card p-4 rounded-4 shadow">
+              <h5 class="fw-bold mb-3 text-dark">What You Will Discover</h5>
+              <ul class="mb-0 text-secondary lh-lg">
+                <li>Explore the three core coffee bean species</li>
+                <li>Discover the flavors of major global coffee origins</li>
+                <li>Find your exclusive coffee bean based on flavor preference</li>
+                <li>Select representative coffee brands from around the world</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content: Find Your Beans by Flavor -->
+    <main class="py-5 bg-light-cream">
+      <div class="container py-3">
+        <div class="mb-4">
+          <p class="text-uppercase fw-bold text-coffee small mb-1">Core Focus</p>
+          <h2 class="fw-bold">Find Your Beans by Flavor</h2>
+          <p class="text-muted">Not sure what to buy? Start with the flavor profile that matches your taste buds.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden coffee-card">
+              <div class="card-banner banner-fruity p-4">
+                <h4 class="fw-bold mb-0 text-dark">Floral &amp; Fruity</h4>
+              </div>
+              <div class="card-body p-4">
+                <p class="fw-semibold mb-1">Flavor Notes:</p>
+                <p class="text-muted small">Jasmine aroma, citrus, berries, and bright, elegant acidity.</p>
+                <p class="fw-semibold mb-1">Recommended Beans:</p>
+                <p class="text-coffee fw-medium mb-3">Ethiopia, Kenya, Panama Geisha</p>
+                <a href="flavors.html" class="btn btn-outline-coffee btn-sm">Explore Fruity Beans</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden coffee-card">
+              <div class="card-banner banner-nutty p-4">
+                <h4 class="fw-bold mb-0 text-dark">Nutty &amp; Caramel</h4>
+              </div>
+              <div class="card-body p-4">
+                <p class="fw-semibold mb-1">Flavor Notes:</p>
+                <p class="text-muted small">Roasted hazelnut, brown sugar, smooth mouthfeel, and balanced sweetness.</p>
+                <p class="fw-semibold mb-1">Recommended Beans:</p>
+                <p class="text-coffee fw-medium mb-3">Brazil, Colombia, Guatemala</p>
+                <a href="flavors.html" class="btn btn-outline-coffee btn-sm">Explore Balanced Beans</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden coffee-card">
+              <div class="card-banner banner-choco p-4">
+                <h4 class="fw-bold mb-0 text-white">Rich &amp; Chocolatey</h4>
+              </div>
+              <div class="card-body p-4">
+                <p class="fw-semibold mb-1">Flavor Notes:</p>
+                <p class="text-muted small">Dark chocolate, cocoa, high body, spicy cedar, and rich bittersweet finish.</p>
+                <p class="fw-semibold mb-1">Recommended Beans:</p>
+                <p class="text-coffee fw-medium mb-3">Indonesia Mandheling, Dark Blends</p>
+                <a href="flavors.html" class="btn btn-outline-coffee btn-sm">Explore Bold Beans</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Navigation to Other Pages -->
+        <div class="row g-4 mt-4 pt-3 border-top">
+          <div class="col-md-3 col-sm-6">
+            <h5 class="fw-bold">Varieties</h5>
+            <p class="text-muted small">Compare Arabica, Robusta, and Liberica caffeine levels and taste.</p>
+            <a href="varieties.html" class="text-coffee text-decoration-none fw-semibold small">View Varieties &rarr;</a>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <h5 class="fw-bold">Origins</h5>
+            <p class="text-muted small">See how climate and soil across Africa, Latin America, and Asia shape flavor.</p>
+            <a href="origins.html" class="text-coffee text-decoration-none fw-semibold small">View Origins &rarr;</a>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <h5 class="fw-bold">Brands</h5>
+            <p class="text-muted small">Discover well-known international roasters and local Malaysian favorites.</p>
+            <a href="brands.html" class="text-coffee text-decoration-none fw-semibold small">View Brands &rarr;</a>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <h5 class="fw-bold">Guide</h5>
+            <p class="text-muted small">Learn 3 simple tips for buying fresh beans and ask us for recommendations.</p>
+            <a href="guide.html" class="text-coffee text-decoration-none fw-semibold small">Read Guide &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container text-center">
+        <ul class="list-inline mb-2">
+          <li class="list-inline-item mx-2"><a href="index.html" class="text-light text-decoration-none small">Home</a></li>
+          <li class="list-inline-item mx-2"><a href="varieties.html" class="text-light text-decoration-none small">Varieties</a></li>
+          <li class="list-inline-item mx-2"><a href="origins.html" class="text-light text-decoration-none small">Origins</a></li>
+          <li class="list-inline-item mx-2"><a href="flavors.html" class="text-light text-decoration-none small">Flavors</a></li>
+          <li class="list-inline-item mx-2"><a href="brands.html" class="text-light text-decoration-none small">Brands</a></li>
+          <li class="list-inline-item mx-2"><a href="guide.html" class="text-light text-decoration-none small">Guide</a></li>
+        </ul>
+        <p class="text-secondary small mb-0">&copy; 2026 Choose Your Own Coffee. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="vendor/bootstrap-5.3.9/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
